@@ -1,0 +1,17 @@
+# .NET build output
+bin/
+obj/
+out/
+*.user
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
